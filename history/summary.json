@@ -12,7 +12,7 @@
     "uptimeYear": "99.86%",
     "time": 114,
     "timeDay": 60,
-    "timeWeek": 80,
+    "timeWeek": 79,
     "timeMonth": 86,
     "timeYear": 105,
     "dailyMinutesDown": {
@@ -38,7 +38,7 @@
     "uptimeYear": "99.55%",
     "time": 776,
     "timeDay": 481,
-    "timeWeek": 811,
+    "timeWeek": 772,
     "timeMonth": 809,
     "timeYear": 773,
     "dailyMinutesDown": {
@@ -64,7 +64,7 @@
     "uptimeYear": "100.00%",
     "time": 371,
     "timeDay": 24,
-    "timeWeek": 354,
+    "timeWeek": 346,
     "timeMonth": 362,
     "timeYear": 368,
     "dailyMinutesDown": {}
@@ -74,16 +74,16 @@
     "url": "https://client.nasini.com.ar",
     "icon": "https://icons.duckduckgo.com/ip3/client.nasini.com.ar.ico",
     "slug": "higyrus-prod",
-    "status": "down",
-    "uptime": "99.45%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.77%",
+    "status": "up",
+    "uptime": "99.43%",
+    "uptimeDay": "68.95%",
+    "uptimeWeek": "95.56%",
+    "uptimeMonth": "98.98%",
+    "uptimeYear": "99.68%",
     "time": 493,
-    "timeDay": 98,
+    "timeDay": 224,
     "timeWeek": 303,
-    "timeMonth": 311,
+    "timeMonth": 313,
     "timeYear": 379,
     "dailyMinutesDown": {
       "2025-12-30": 22,
@@ -92,7 +92,7 @@
       "2026-06-07": 99,
       "2026-11-10": 638,
       "2026-11-09": 189,
-      "2026-12-21": 0
+      "2026-12-21": 447
     }
   }
 ]
