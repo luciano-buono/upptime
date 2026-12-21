@@ -74,13 +74,13 @@
     "url": "https://client.nasini.com.ar",
     "icon": "https://icons.duckduckgo.com/ip3/client.nasini.com.ar.ico",
     "slug": "higyrus-prod",
-    "status": "up",
+    "status": "down",
     "uptime": "99.45%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.77%",
-    "time": 492,
+    "time": 493,
     "timeDay": 98,
     "timeWeek": 303,
     "timeMonth": 311,
@@ -91,7 +91,8 @@
       "2026-04-18": 71,
       "2026-06-07": 99,
       "2026-11-10": 638,
-      "2026-11-09": 189
+      "2026-11-09": 189,
+      "2026-12-21": 0
     }
   }
 ]
